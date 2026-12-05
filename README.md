@@ -4,21 +4,24 @@
 
 **MORSE OPLA** *(Open Pocket Learning Aid — Thiết bị hỗ trợ học tập mã Morse bỏ túi mã nguồn mở)* là thiết bị học và luyện tập mã Morse nhỏ gọn, mã nguồn mở, sử dụng vi điều khiển **ESP32-C3 SuperMini**, màn hình **OLED SSD1306 128×64**, các nút nhấn điều hướng/gõ phím, còi thụ động (passive buzzer) và vỏ in 3D.
 
+> See [SOURCE.md](SOURCE.md) for full architecture, pinout, firmware modules, and build instructions.  
+> Xem [SOURCE.md](SOURCE.md) để biết chi tiết kiến trúc, sơ đồ chân, mô-đun firmware và hướng dẫn nạp code.
+
 ---
 
-## Prototype 1 — Contents / Thành phần phiên bản Prototype 1
+## Prototype 1 (`V0.1`) — Contents / Thành phần phiên bản Prototype 1 (`V0.1`)
 
 | Path / Đường dẫn | Description (EN) | Mô tả (VI) |
 | :--- | :--- | :--- |
-| `OPLAv0.51/OPLAv0.51.ino` | Main Arduino firmware (v0.51) for ESP32-C3 SuperMini | Chương trình cơ sở Arduino chính (v0.51) cho ESP32-C3 SuperMini |
-| `OPLAv0.51/graphics_*.h` | OLED UI bitmap & graphics headers (`modes`, `actions`, `navigation`, `splash`) | Các tệp tiêu đề đồ họa & biểu tượng giao diện OLED |
+| `OPLAV0.1/OPLAV0.1.ino` | Main Arduino firmware (`V0.1`) for ESP32-C3 SuperMini | Chương trình cơ sở Arduino chính (`V0.1`) cho ESP32-C3 SuperMini |
+| `OPLAV0.1/graphics_*.h` | OLED UI bitmap & graphics headers (`modes`, `actions`, `navigation`, `splash`) | Các tệp tiêu đề đồ họa & biểu tượng giao diện OLED |
 | `OPLA_CASE_V0.1.step` | 3D CAD model — main enclosure case (STEP) | Mô hình 3D CAD — phần thân vỏ chính (STEP) |
 | `OPLA_COVER_V0.1.step` | 3D CAD model — enclosure cover (STEP) | Mô hình 3D CAD — phần nắp vỏ (STEP) |
-| `Báo cáo dự án MORSE_OPLA (REV2).docx` | Project report (Vietnamese, REV2) | Báo cáo dự án MORSE_OPLA (REV2) |
+| `SOURCE.md` | Detailed technical & source documentation (EN/VI) | Tài liệu kỹ thuật & mã nguồn chi tiết (EN/VI) |
 
 ---
 
-## Hardware & Pinout / Phần cứng & Sơ đồ chân (`v0.51`)
+## Hardware & Pinout / Phần cứng & Sơ đồ chân (`V0.1`)
 
 - **MCU:** ESP32-C3 SuperMini
 - **Display / Màn hình:** SSD1306 128×64 I2C OLED (`0x3C` — `SDA: GPIO 3`, `SCL: GPIO 4`)
